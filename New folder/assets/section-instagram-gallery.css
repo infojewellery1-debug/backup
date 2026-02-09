@@ -1,0 +1,152 @@
+.insta-gallery .insta-gallery-section.two-column{ display: grid; grid-template-columns: repeat(2,1fr);}
+.insta-gallery .insta-gallery-section.three-column{ display: grid;  grid-template-columns: repeat(3,1fr);}
+.insta-gallery .insta-gallery-section.four-column{ display: grid; grid-template-columns: repeat(4,1fr);}
+.insta-gallery .insta-gallery-section.five-column{ display: grid; grid-template-columns: repeat(5,1fr);}
+.insta-gallery .insta-gallery-section.six-column{ display: grid; grid-template-columns: repeat(6,1fr);}
+.insta-gallery .insta-gallery-section{  row-gap: 0;}
+@media screen and (max-width: 1199px) and (min-width: 751px) {
+.insta-gallery .insta-gallery-section.four-column{ display: grid; grid-template-columns: repeat(2,1fr);}
+.insta-gallery .insta-gallery-section.five-column{ display: grid; grid-template-columns: repeat(3,1fr);}
+.insta-gallery .insta-gallery-section.six-column{ display: grid; grid-template-columns: repeat(3,1fr);}
+/* .insta-gallery .insta-gallery-section { column-gap: var(--grid-mobile-horizontal-spacing); row-gap: var(--grid-mobile-vertical-spacing);}   */
+}
+ @media screen and (max-width: 750px) {
+ .insta-gallery .insta-gallery-section.two-column{ display: grid; grid-template-columns: repeat(1,1fr);}
+.insta-gallery .insta-gallery-section.three-column{ display: grid;  grid-template-columns: repeat(1,1fr);}
+.insta-gallery .insta-gallery-section.four-column{ display: grid; grid-template-columns: repeat(1,1fr);}
+.insta-gallery .insta-gallery-section.five-column{ display: grid; grid-template-columns: repeat(2,1fr);}
+.insta-gallery .insta-gallery-section.six-column{ display: grid; grid-template-columns: repeat(1,1fr);}
+/* .insta-gallery .insta-gallery-section { column-gap: var(--grid-mobile-horizontal-spacing);row-gap: var(--grid-mobile-vertical-spacing);} */
+ }
+@media screen and (max-width: 480px) {
+.insta-gallery .insta-gallery-section.five-column{ display: grid; grid-template-columns: repeat(1,1fr);}  
+}
+.insta-gallery .title-wrapper-with-link.content-align--left{align-items: flex-start;}
+.insta-gallery .title-wrapper-with-link.content-align--center{align-items: center;}
+.insta-gallery .insta-gallery-section .insta-gallery-wrapper .insta-gallery-block-image img.insta-gallery-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s linear;
+}
+.insta-gallery-inner.banner--content-align-center {
+    align-items: center;
+    text-align: center;
+}
+.insta-gallery-inner.banner--content-align-right {
+    align-items: flex-end;
+    text-align: right;
+}
+.insta-gallery-inner.banner--content-align-left {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.insta-gallery .insta-gallery-section:not(.background-none) .insta-gallery-wrapper {
+  background: rgb(var(--color-background));
+/*   height: 100%; */
+}
+
+.insta-gallery .dt-sc-insta-gallery-section.background-primary .insta-gallery-wrapper {
+  background: rgb(var(--color-background)) linear-gradient(rgba(var(--color-foreground), 0.04), rgba(var(--color-foreground), 0.04));
+}
+.insta-gallery-section .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner h4.main-title a{color:var(--color-foreground);}
+/*Overlay style*/
+.insta-gallery-section.overlay .insta-gallery-wrapper{ position: relative;}
+/* margin:0px 10px 10px 0px; */
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-block-image{width:100%; height:100%; }
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content {   
+  position: absolute; top: 20px; bottom: 20px; margin: auto; left: 20px; right: 20px; 
+ background: rgb(var(--color-base-accent-3));width: 60px; height: 60px; opacity:0; border-radius:50%;  transition: all var(--duration-default) linear;}
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content {   display: -webkit-flex; flex-direction:column;padding:30px; align-items:center; justify-content:center;  transition: all var(--duration-default) linear;}
+.insta-gallery-section.overlay .insta-gallery-wrapper{transition: all 0.3s linear;overflow:hidden;will-change:transform;}
+
+/* custom css */
+.custom-insta{padding:0 20px;}
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner .banner-button svg{width:35px;height:35px}
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner .sub-title,
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner .sub-title{margin: 0;margin-right: auto;font-weight:500;letter-spacing:2.6px;}
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner .description{margin: 0;text-align: left;}
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner .banner-button{display:flex;}
+.insta-gallery-section.overlay .insta-gallery-wrapper:hover .insta-gallery-content {opacity:0.9; transition: all var(--duration-default) linear;}
+.insta-gallery-section.overlay p.icon-svg svg {width: 40px;height: 40px; display:flex;transition:all .3s linear;align-items:center;justify-content:center;}
+
+.insta-gallery-section.overlay p.icon-svg svg:hover{color:rgb(var(--color-base-accent-2));transform:scale(1.05);transition:all .3s linear;}
+.insta-gallery-section.overlay p.icon-svg{margin:0;transition: all .2s ease-in-out;}
+/* .insta-gallery .insta_bottom{    padding-top: 40px;} */
+
+@media screen and (max-width: 1540px) {
+.insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner{padding:20px;}
+}
+
+@media screen and (max-width:750px){
+ .insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner{padding:30px; justify-content: space-between;}
+}
+@media screen and (max-width: 480px) {
+  .insta-gallery-section.overlay .insta-gallery-wrapper .insta-gallery-content .insta-gallery-inner{padding:20px; justify-content: space-between;}
+}
+
+/* .shopify-section.reveal .insta-gallery .swiper {
+    animation: fadeInUp var(--anim--medium-time) ease both;
+} */
+
+/* dt-insta custom */
+/* .insta-gallery-wrapper .title, .title-wrapper-with-link {
+    margin: 3rem!important;
+}
+
+.insta-gallery-wrapper{
+ margin-block: 22px 0 !important;
+} */
+/* .insta-gallery-wrapper .title-wrapper-with-link h0 {
+  
+    position: absolute;
+    top: 0px;
+    opacity: .05;
+    font-weight: var(--font-body-weight);
+    color: var(--color-base-accent-3);
+} */
+
+/* .insta-gallery-section.overlay>* {
+ 
+    width: 16.6%;
+    object-fit: cover;
+}
+@media screen and (max-width: 1200px) {
+  .insta-gallery-section.overlay>*{
+    width: 33.3%; 
+}}
+@media screen and (max-width: 750px) {
+   .insta-gallery-section.overlay>*{
+    width: 50%; 
+}
+@media screen and (max-width: 575px) {
+  .insta-gallery-section.overlay>*{
+    width: 100%; 
+}
+} */
+.insta-gallery-wrapper  insta-slider .swiper{cursor:grab;}
+.insta-gallery-wrapper .title-wrapper-with-link {
+   margin-bottom: 1.7rem;
+}
+.insta-gallery-section.overlay p.icon-svg:hover {
+/*     transform: scale(1.2); */
+/*   transition:all var(--duration-default)  linear; */
+}
+.insta_bottom {
+    cursor: pointer;}
+.insta-gallery-block-image{
+  transition: all var(--duration-default) linear;
+}
+.insta-gallery-block-image:hover {
+    transform: rotate(-2deg) scale(1.2);
+    transition: all var(--duration-default) linear;
+}
+
+.insta-gallery-wrapper .swiper-slide {
+    flex-shrink: 0;
+    width: 100%;height:auto;
+    position: relative;
+    transition-property: transform;
+    list-style: none;
+}
